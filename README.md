@@ -23,10 +23,10 @@ Minha experiência formal é em logística, e-commerce e centro de distribuiçã
 ## Projetos em destaque
 
 - [auditoria_bancaria](https://github.com/Sharkduh/auditoria_bancaria) — conciliação bancária e auditoria de custos com Python, DuckDB, Pandas e Streamlit, em arquitetura Medallion.
-- [Saas_Log](https://github.com/Sharkduh/Saas_Log) — pipeline de dados logísticos com camadas Silver/Gold, métricas de SLA, Airflow, PostgreSQL e dashboard em Streamlit.
-- [sql-advanced-cost-audit](https://github.com/Sharkduh/sql-advanced-cost-audit) — auditoria avançada de custos em SQL, com CTEs, window functions, views e testes de qualidade.
-- [data-engineer-junior-project](https://github.com/Sharkduh/data-engineer-junior-project) — pipeline ETL de e-commerce com Python, PostgreSQL, Airflow e Docker.
-- [projeto_etl_ecommerce](https://github.com/Sharkduh/projeto_etl_ecommerce) — ETL de dados de e-commerce com Python, Pandas, PostgreSQL e Power BI.
+- [Saas_Log](https://github.com/Sharkduh/Saas_Log) — pipeline de dados logísticos com camadas Silver/Gold, métricas de SLA, Airflow, DuckDB e dashboard em Streamlit.
+- [sql-advanced-cost-audit](https://github.com/Sharkduh/sql-advanced-cost-audit) — auditoria avançada de custos em PostgreSQL/SQL, com CTEs, window functions, views e testes de qualidade.
+- [data-engineer-junior-project](https://github.com/Sharkduh/data-engineer-junior-project) — pipeline de ingestão e orquestração com Python, Apache Airflow, MinIO (Data Lake) e Docker.
+- [projeto_etl_ecommerce](https://github.com/Sharkduh/projeto_etl_ecommerce) — ETL de dados de e-commerce com Python e Pandas, da extração de CSVs ao arquivo processado.
 - [energia-dashboard](https://github.com/Sharkduh/energia-dashboard) — dashboard de consumo de energia com Python, Pandas, Plotly e Streamlit.
 
 ## Disponibilidade
